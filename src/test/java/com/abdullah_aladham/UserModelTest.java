@@ -22,6 +22,10 @@ private  User user =new User(1,"Obada","123456789","@obada","obada@example.com")
 	}
 	
 	@Test
+	void TestGetName() throws Exception {
+		String Expected ="Obada";
+		assertEquals(Expected,user.getName());
+	}
 //	@Test
 //	void TestsetId(int newId) throws Exception {
 //		// actual=user.setId(newId);
