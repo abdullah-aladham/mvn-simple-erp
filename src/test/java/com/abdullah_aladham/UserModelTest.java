@@ -20,11 +20,13 @@ private  User user =new User(1,"Obada","123456789","@obada","obada@example.com")
 		assertEquals(1,Actual);
 		
 	}
+	
 	@Test
-	void TestsetId(int newId) throws Exception {
-		
-		assertEquals(newId,user.setId(newId));
-	}
+//	@Test
+//	void TestsetId(int newId) throws Exception {
+//		// actual=user.setId(newId);
+//		 assertEquals(newId,user.setId(newId));
+//	}//This test is paused till i really learn how to deal with void function testing
 	
 
 }
