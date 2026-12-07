@@ -2,10 +2,10 @@ package entities;
 
 import EntityEnums.EmployeeRoleEnum;
 
-public class Employee extends user{
+public class Employee extends User{
 	
-public Employee(int id, String name) {
-		super(id, name);
+public Employee(int id, String name,String MobileNum ,String username, String email) {
+		super(id, name, MobileNum, username, email);
 		// TODO Auto-generated constructor stub
 	}
 private EmployeeRoleEnum role;
