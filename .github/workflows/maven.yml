@@ -1,4 +1,4 @@
-name: Maven WorkFlow
+name: Java Build With Maven
 
 on:
  push:
@@ -12,10 +12,14 @@ jobs:
   steps:
 	
   - uses: actions/checkout@v6
-  - name: Install JAVASE-1.8
-  - uses: actions/setup-java@4
+  - name: Setup Java 25 
+    uses: actions/setup-java@v6
     with:
-		java-version: '8'
-		
-  - name: Java Syntax Check
-  - run : javac src/main/java/*.java 	
+     java-version: 25
+     distribution: 'Oracle'
+     cache: maven
+  - name: Build Application
+    uses: mvn -B Package --file pom.xml
+	
+  - name: Update Dependency graph
+    uses: advanced-security/maven-dependency-submission-action@v4	
