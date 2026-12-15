@@ -152,5 +152,7 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
-
+#secret credential files 
+.env
+*.env
 # End of https://www.toptal.com/developers/gitignore/api/eclipse,maven,java,windows,git

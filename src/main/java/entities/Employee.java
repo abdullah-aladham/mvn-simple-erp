@@ -1,7 +1,8 @@
 package entities;
 
 import EntityEnums.EmployeeRoleEnum;
-
+import jakarta.persistence.Entity;
+@Entity
 public class Employee extends User{
 	
 public Employee(int id, String name,String MobileNum ,String username, String email) {

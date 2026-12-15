@@ -1,5 +1,8 @@
 package entities;
 import java.util.*;
+
+import jakarta.persistence.Entity;
+@Entity
 public class Customer extends User {
 public Customer(int id, String name,String MobileNum ,String username, String email) {
 		super(id, name,MobileNum,username,email);
