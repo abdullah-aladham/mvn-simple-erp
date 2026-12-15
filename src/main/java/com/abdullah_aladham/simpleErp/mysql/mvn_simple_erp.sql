@@ -1,0 +1,1 @@
+create database mvn_simple_erp;
